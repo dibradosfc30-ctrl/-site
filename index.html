@@ -10,100 +10,105 @@
     --roxo: #6A0DAD; --roxo-claro: #9B4DDB; --preto: #0d0a14;
     --card: #1a1424; --texto: #e8e0f0; --texto-suave: #b0a5c0;
   }
-  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--preto); color: var(--texto); line-height: 1.6; overflow-x: hidden; }
-  .hero { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem 1.5rem; background: radial-gradient(circle at 50% 0%, rgba(106,13,173,0.35), transparent 60%), radial-gradient(circle at 80% 80%, rgba(155,77,219,0.15), transparent 50%), var(--preto); }
-  .cobra { width: 150px; height: 150px; border-radius: 50%; border: 3px solid var(--roxo-claro); box-shadow: 0 0 40px rgba(106,13,173,0.6); margin-bottom: 1.5rem; object-fit: cover; animation: flutua 3s ease-in-out infinite; }
-  @keyframes flutua { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
-  .hero h1 { font-size: 2.8rem; font-weight: 800; background: linear-gradient(90deg, var(--roxo-claro), #d9b3ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 0.5rem; }
-  .hero .sub { font-size: 1.15rem; color: var(--texto-suave); margin-bottom: 2rem; max-width: 600px; }
-  .btns { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
-  .btn { padding: 0.9rem 2rem; border-radius: 50px; font-weight: 700; text-decoration: none; font-size: 1rem; transition: transform 0.2s; display: inline-block; }
-  .btn-primary { background: linear-gradient(90deg, var(--roxo), var(--roxo-claro)); color: white; box-shadow: 0 6px 20px rgba(106,13,173,0.5); }
-  .btn-primary:hover { transform: translateY(-3px); }
-  .btn-ghost { background: transparent; color: var(--texto); border: 2px solid var(--roxo); }
-  .btn-ghost:hover { background: var(--roxo); }
-  .scroll-hint { margin-top: 3rem; color: var(--texto-suave); font-size: 0.85rem; animation: flutua 2s infinite; }
-  section { padding: 4.5rem 1.5rem; max-width: 1000px; margin: 0 auto; }
-  .titulo { text-align: center; font-size: 2rem; font-weight: 800; margin-bottom: 0.5rem; color: var(--roxo-claro); }
-  .titulo-sub { text-align: center; color: var(--texto-suave); margin-bottom: 3rem; }
-  .sobre-texto { background: var(--card); border-radius: 20px; padding: 2rem; border: 1px solid rgba(155,77,219,0.2); font-size: 1.05rem; color: var(--texto-suave); }
-  .sobre-texto strong { color: var(--texto); }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
-  .card { background: var(--card); border-radius: 18px; padding: 1.8rem; border: 1px solid rgba(155,77,219,0.15); transition: transform 0.2s, border-color 0.2s; }
-  .card:hover { transform: translateY(-5px); border-color: var(--roxo-claro); }
-  .card .icone { font-size: 2.2rem; margin-bottom: 0.8rem; }
-  .card h3 { font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--texto); }
-  .card p { color: var(--texto-suave); font-size: 0.95rem; }
-  .cmd-cat { margin-bottom: 2rem; }
-  .cmd-cat-titulo { font-size: 1.3rem; font-weight: 700; color: var(--roxo-claro); margin-bottom: 1rem; }
-  .cmd { background: var(--card); border-radius: 12px; padding: 1rem 1.3rem; margin-bottom: 0.7rem; border-left: 4px solid var(--roxo); display: flex; flex-direction: column; }
-  .cmd code { font-family: "Courier New", monospace; color: #d9b3ff; font-weight: 700; font-size: 1.02rem; }
-  .cmd span { color: var(--texto-suave); font-size: 0.9rem; margin-top: 0.2rem; }
-  footer { text-align: center; padding: 3rem 1.5rem; border-top: 1px solid rgba(155,77,219,0.2); color: var(--texto-suave); font-size: 0.9rem; }
-  footer .cobra-mini { width: 60px; height: 60px; border-radius: 50%; margin-bottom: 1rem; border: 2px solid var(--roxo); }
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--preto); color: var(--texto); line-height: 1.6; }
+  .hero { text-align: center; padding: 3.5rem 1.5rem 2rem; background: radial-gradient(circle at 50% 0%, rgba(106,13,173,0.4), transparent 65%), var(--preto); }
+  .cobra { width: 120px; height: 120px; border-radius: 50%; border: 3px solid var(--roxo-claro); box-shadow: 0 0 35px rgba(106,13,173,0.6); margin-bottom: 1rem; object-fit: cover; animation: flutua 3s ease-in-out infinite; }
+  @keyframes flutua { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+  .hero h1 { font-size: 2.4rem; font-weight: 800; background: linear-gradient(90deg, var(--roxo-claro), #d9b3ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .hero p { color: var(--texto-suave); margin-top: 0.5rem; }
+  .abas { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; padding: 1.5rem 1rem; position: sticky; top: 0; background: rgba(13,10,20,0.95); backdrop-filter: blur(10px); z-index: 10; border-bottom: 1px solid rgba(155,77,219,0.2); }
+  .aba-btn { padding: 0.7rem 1.4rem; border-radius: 50px; border: 2px solid var(--roxo); background: transparent; color: var(--texto); font-weight: 700; font-size: 0.95rem; cursor: pointer; transition: all 0.2s; }
+  .aba-btn:hover { background: rgba(106,13,173,0.3); }
+  .aba-btn.ativa { background: linear-gradient(90deg, var(--roxo), var(--roxo-claro)); border-color: transparent; box-shadow: 0 4px 15px rgba(106,13,173,0.5); }
+  .conteudo { max-width: 850px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+  .painel { display: none; animation: aparece 0.4s ease; }
+  .painel.ativo { display: block; }
+  @keyframes aparece { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+  .painel h2 { font-size: 1.8rem; color: var(--roxo-claro); margin-bottom: 0.3rem; }
+  .painel .desc { color: var(--texto-suave); margin-bottom: 2rem; }
+  .cmd { background: var(--card); border-radius: 12px; padding: 1rem 1.3rem; margin-bottom: 0.7rem; border-left: 4px solid var(--roxo); }
+  .cmd code { font-family: "Courier New", monospace; color: #d9b3ff; font-weight: 700; font-size: 1.05rem; }
+  .cmd span { display: block; color: var(--texto-suave); font-size: 0.9rem; margin-top: 0.2rem; }
+  .cat-titulo { font-size: 1.1rem; color: var(--roxo-claro); font-weight: 700; margin: 1.5rem 0 0.8rem; }
+  .passo { display: flex; gap: 1rem; background: var(--card); border-radius: 14px; padding: 1.3rem; margin-bottom: 1rem; border: 1px solid rgba(155,77,219,0.15); }
+  .passo .num { flex-shrink: 0; width: 38px; height: 38px; border-radius: 50%; background: linear-gradient(135deg, var(--roxo), var(--roxo-claro)); display: flex; align-items: center; justify-content: center; font-weight: 800; }
+  .passo .txt h3 { font-size: 1.1rem; margin-bottom: 0.2rem; }
+  .passo .txt p { color: var(--texto-suave); font-size: 0.95rem; }
+  .feat { background: var(--card); border-radius: 14px; padding: 1.5rem; margin-bottom: 1rem; border: 1px solid rgba(155,77,219,0.15); }
+  .feat h3 { color: var(--texto); margin-bottom: 0.4rem; font-size: 1.15rem; }
+  .feat p { color: var(--texto-suave); font-size: 0.95rem; }
+  footer { text-align: center; padding: 2.5rem 1.5rem; border-top: 1px solid rgba(155,77,219,0.2); color: var(--texto-suave); font-size: 0.9rem; }
   footer strong { color: var(--roxo-claro); }
-  @media (max-width: 600px) { .hero h1 { font-size: 2.1rem; } .cobra { width: 120px; height: 120px; } section { padding: 3.5rem 1.2rem; } }
 </style>
 </head>
 <body>
   <div class="hero">
     <img src="https://i.imgur.com/JFsY739.png" alt="Dibrados FC" class="cobra">
-    <h1>Dibrados FC :snake</h1>
-    <p class="sub">O bot oficial da Torcida dos Dibrados F.C — tickets, moderação, boas-vindas, sorteios e muito mais, tudo com a cara da nossa torcida. 💜⚽</p>
-    <div class="btns">
-      <a href="#comandos" class="btn btn-primary">Ver comandos</a>
-      <a href="#sobre" class="btn btn-ghost">Sobre o bot</a>
-    </div>
-    <div class="scroll-hint">↓ role pra conhecer</div>
+    <h1>Dibrados FC 🐍</h1>
+    <p>Bot oficial da Torcida dos Dibrados F.C 💜⚽</p>
   </div>
-  <section id="sobre">
-    <h2 class="titulo">Sobre o Bot</h2>
-    <p class="titulo-sub">Feito com carinho pra torcida do Dibrados</p>
-    <div class="sobre-texto">
-      <p>O <strong>Dibrados FC</strong> é o bot oficial do servidor da nossa torcida. Ele cuida de tudo por aqui: recebe os novos membros com <strong>boas-vindas</strong>, organiza o atendimento com um <strong>sistema de tickets</strong> completo, mantém a paz com <strong>moderação e proteção anti-spam</strong>, solta <strong>anúncios oficiais</strong> e ainda anima a galera com <strong>sorteios</strong>.</p>
-      <br>
-      <p>Tudo isso rodando 24 horas, com a identidade visual roxa do <strong>Dibrados F.C</strong>. :snake💜</p>
-    </div>
-  </section>
-  <section id="recursos">
-    <h2 class="titulo">O que ele faz</h2>
-    <p class="titulo-sub">Recursos principais do bot</p>
-    <div class="grid">
-      <div class="card"><div class="icone">🎫</div><h3>Tickets</h3><p>Painel com botões de Suporte, Denúncias e Imprensa. Reivindicação pela staff, transcrição completa e log de cada atendimento.</p></div>
-      <div class="card"><div class="icone">👋</div><h3>Boas-vindas</h3><p>Recebe cada novo membro com mensagem personalizada no canal e no privado, com a arte da torcida.</p></div>
-      <div class="card"><div class="icone">🔨</div><h3>Moderação</h3><p>Ban, kick, mute, unmute e limpeza de mensagens. Só a staff tem acesso.</p></div>
-      <div class="card"><div class="icone">🛡️</div><h3>Proteção</h3><p>Anti-spam e anti-divulgação automáticos, mantendo o servidor limpo.</p></div>
-      <div class="card"><div class="icone">📢</div><h3>Anúncios</h3><p>Comunicados oficiais em embed personalizado, feitos pelo Presidente.</p></div>
-      <div class="card"><div class="icone">🎉</div><h3>Sorteios</h3><p>Sorteios com botão de participação: um clique pra entrar e o bot escolhe o ganhador.</p></div>
-    </div>
-  </section>
-  <section id="comandos">
-    <h2 class="titulo">Comandos</h2>
-    <p class="titulo-sub">Tudo que você pode usar</p>
-    <div class="cmd-cat">
-      <div class="cmd-cat-titulo">🎫 Tickets</div>
+  <div class="abas">
+    <button class="aba-btn ativa" onclick="mostrar('comandos', this)">📜 Comandos</button>
+    <button class="aba-btn" onclick="mostrar('tickets', this)">🎫 Tickets</button>
+    <button class="aba-btn" onclick="mostrar('avisos', this)">📢 Avisos</button>
+    <button class="aba-btn" onclick="mostrar('sorteios', this)">🎉 Sorteios</button>
+  </div>
+  <div class="conteudo">
+    <div id="comandos" class="painel ativo">
+      <h2>📜 Comandos</h2>
+      <p class="desc">Todos os comandos do bot, organizados por categoria.</p>
+      <div class="cat-titulo">🎫 Tickets</div>
       <div class="cmd"><code>/painel_ticket</code><span>Envia o painel de atendimento (Presidente)</span></div>
-    </div>
-    <div class="cmd-cat">
-      <div class="cmd-cat-titulo">🔨 Moderação</div>
+      <div class="cat-titulo">🔨 Moderação</div>
       <div class="cmd"><code>/ban</code><span>Bane um membro</span></div>
       <div class="cmd"><code>/kick</code><span>Expulsa um membro</span></div>
       <div class="cmd"><code>/mute</code><span>Silencia um membro</span></div>
       <div class="cmd"><code>/unmute</code><span>Remove o silêncio</span></div>
       <div class="cmd"><code>/clear</code><span>Apaga mensagens do canal</span></div>
-    </div>
-    <div class="cmd-cat">
-      <div class="cmd-cat-titulo">📢 Comunidade</div>
+      <div class="cat-titulo">📢 Comunidade</div>
       <div class="cmd"><code>/anuncio</code><span>Faz um anúncio oficial (Presidente)</span></div>
       <div class="cmd"><code>/sorteio</code><span>Cria um sorteio com botão (Presidente)</span></div>
+      <div class="cat-titulo">📊 Informação</div>
+      <div class="cmd"><code>/stats</code><span>Estatísticas do servidor com botões de online, call e pesquisa</span></div>
       <div class="cmd"><code>/tempo</code><span>Mostra seu tempo em call</span></div>
       <div class="cmd"><code>/ranking_call</code><span>Ranking de tempo em call</span></div>
+      <div class="cmd"><code>/perfil</code><span>Mostra informações de um membro</span></div>
     </div>
-  </section>
+    <div id="tickets" class="painel">
+      <h2>🎫 Sistema de Tickets</h2>
+      <p class="desc">Atendimento organizado com botões, reivindicação e registro completo.</p>
+      <div class="passo"><div class="num">1</div><div class="txt"><h3>Abrir</h3><p>O membro clica em Suporte, Denúncias ou Imprensa no painel e um canal privado é criado só pra ele e a staff.</p></div></div>
+      <div class="passo"><div class="num">2</div><div class="txt"><h3>Reivindicar</h3><p>A staff clica em "Reivindicar Ticket" pra assumir o atendimento — assim todos sabem quem está cuidando.</p></div></div>
+      <div class="passo"><div class="num">3</div><div class="txt"><h3>Fechar</h3><p>Ao fechar, o bot gera uma transcrição completa em HTML e envia pro canal de logs.</p></div></div>
+      <div class="passo"><div class="num">4</div><div class="txt"><h3>Registro</h3><p>Fica salvo quem abriu, quem reivindicou, quem fechou, data de abertura e de encerramento. O autor recebe tudo no privado também.</p></div></div>
+    </div>
+    <div id="avisos" class="painel">
+      <h2>📢 Avisos Oficiais</h2>
+      <p class="desc">Comunicados da torcida em destaque, feitos pelo Presidente.</p>
+      <div class="feat"><h3>Como funciona</h3><p>O Presidente usa o comando <code style="color:#d9b3ff">/anuncio</code> com um título e uma mensagem. O bot cria um comunicado bonito, em roxo, com a identidade do Dibrados.</p></div>
+      <div class="feat"><h3>Quem pode</h3><p>Apenas o cargo 👑 Presidente pode fazer anúncios oficiais, garantindo que só comunicados verdadeiros saiam.</p></div>
+      <div class="feat"><h3>Onde aparece</h3><p>O aviso é enviado no canal onde o comando é usado — normalmente o canal de anúncios da torcida.</p></div>
+    </div>
+    <div id="sorteios" class="painel">
+      <h2>🎉 Sorteios</h2>
+      <p class="desc">Sorteios justos com botão de participação e escolha automática.</p>
+      <div class="passo"><div class="num">1</div><div class="txt"><h3>Criar</h3><p>O Presidente usa <code style="color:#d9b3ff">/sorteio</code>, define o prêmio e a duração em minutos.</p></div></div>
+      <div class="passo"><div class="num">2</div><div class="txt"><h3>Participar</h3><p>A galera clica no botão "Participar" 🎉 — um clique por pessoa, sem trapaça.</p></div></div>
+      <div class="passo"><div class="num">3</div><div class="txt"><h3>Ganhador</h3><p>Quando o tempo acaba, o bot escolhe um ganhador aleatório entre os participantes e anuncia no canal.</p></div></div>
+    </div>
+  </div>
   <footer>
-    <img src="https://i.imgur.com/JFsY739.png" alt="Dibrados FC" class="cobra-mini">
     <p><strong>Dibrados FC 🐍</strong></p>
     <p>Bot oficial da Torcida dos Dibrados F.C • Feito com 💜</p>
   </footer>
+  <script>
+    function mostrar(id, btn) {
+      document.querySelectorAll('.painel').forEach(p => p.classList.remove('ativo'));
+      document.querySelectorAll('.aba-btn').forEach(b => b.classList.remove('ativa'));
+      document.getElementById(id).classList.add('ativo');
+      btn.classList.add('ativa');
+      window.scrollTo({ top: document.querySelector('.abas').offsetTop, behavior: 'smooth' });
+    }
+  </script>
 </body>
-</html>
+ </html>
