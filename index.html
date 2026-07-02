@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dibrados FC • Bot Oficial</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --roxo: #6A0DAD; --roxo-claro: #9B4DDB; --preto: #0d0a14;
+    --card: #1a1424; --texto: #e8e0f0; --texto-suave: #b0a5c0;
+  }
+  body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--preto); color: var(--texto); line-height: 1.6; overflow-x: hidden; }
+  .hero { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2rem 1.5rem; background: radial-gradient(circle at 50% 0%, rgba(106,13,173,0.35), transparent 60%), radial-gradient(circle at 80% 80%, rgba(155,77,219,0.15), transparent 50%), var(--preto); }
+  .cobra { width: 150px; height: 150px; border-radius: 50%; border: 3px solid var(--roxo-claro); box-shadow: 0 0 40px rgba(106,13,173,0.6); margin-bottom: 1.5rem; object-fit: cover; animation: flutua 3s ease-in-out infinite; }
+  @keyframes flutua { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-12px)} }
+  .hero h1 { font-size: 2.8rem; font-weight: 800; background: linear-gradient(90deg, var(--roxo-claro), #d9b3ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 0.5rem; }
+  .hero .sub { font-size: 1.15rem; color: var(--texto-suave); margin-bottom: 2rem; max-width: 600px; }
+  .btns { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+  .btn { padding: 0.9rem 2rem; border-radius: 50px; font-weight: 700; text-decoration: none; font-size: 1rem; transition: transform 0.2s; display: inline-block; }
+  .btn-primary { background: linear-gradient(90deg, var(--roxo), var(--roxo-claro)); color: white; box-shadow: 0 6px 20px rgba(106,13,173,0.5); }
+  .btn-primary:hover { transform: translateY(-3px); }
+  .btn-ghost { background: transparent; color: var(--texto); border: 2px solid var(--roxo); }
+  .btn-ghost:hover { background: var(--roxo); }
+  .scroll-hint { margin-top: 3rem; color: var(--texto-suave); font-size: 0.85rem; animation: flutua 2s infinite; }
+  section { padding: 4.5rem 1.5rem; max-width: 1000px; margin: 0 auto; }
+  .titulo { text-align: center; font-size: 2rem; font-weight: 800; margin-bottom: 0.5rem; color: var(--roxo-claro); }
+  .titulo-sub { text-align: center; color: var(--texto-suave); margin-bottom: 3rem; }
+  .sobre-texto { background: var(--card); border-radius: 20px; padding: 2rem; border: 1px solid rgba(155,77,219,0.2); font-size: 1.05rem; color: var(--texto-suave); }
+  .sobre-texto strong { color: var(--texto); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.2rem; }
+  .card { background: var(--card); border-radius: 18px; padding: 1.8rem; border: 1px solid rgba(155,77,219,0.15); transition: transform 0.2s, border-color 0.2s; }
+  .card:hover { transform: translateY(-5px); border-color: var(--roxo-claro); }
+  .card .icone { font-size: 2.2rem; margin-bottom: 0.8rem; }
+  .card h3 { font-size: 1.2rem; margin-bottom: 0.5rem; color: var(--texto); }
+  .card p { color: var(--texto-suave); font-size: 0.95rem; }
+  .cmd-cat { margin-bottom: 2rem; }
+  .cmd-cat-titulo { font-size: 1.3rem; font-weight: 700; color: var(--roxo-claro); margin-bottom: 1rem; }
+  .cmd { background: var(--card); border-radius: 12px; padding: 1rem 1.3rem; margin-bottom: 0.7rem; border-left: 4px solid var(--roxo); display: flex; flex-direction: column; }
+  .cmd code { font-family: "Courier New", monospace; color: #d9b3ff; font-weight: 700; font-size: 1.02rem; }
+  .cmd span { color: var(--texto-suave); font-size: 0.9rem; margin-top: 0.2rem; }
+  footer { text-align: center; padding: 3rem 1.5rem; border-top: 1px solid rgba(155,77,219,0.2); color: var(--texto-suave); font-size: 0.9rem; }
+  footer .cobra-mini { width: 60px; height: 60px; border-radius: 50%; margin-bottom: 1rem; border: 2px solid var(--roxo); }
+  footer strong { color: var(--roxo-claro); }
+  @media (max-width: 600px) { .hero h1 { font-size: 2.1rem; } .cobra { width: 120px; height: 120px; } section { padding: 3.5rem 1.2rem; } }
+</style>
+</head>
+<body>
+  <div class="hero">
+    <img src="https://i.imgur.com/JFsY739.png" alt="Dibrados FC" class="cobra">
+    <h1>Dibrados FC 🐍</h1>
+    <p class="sub">O bot oficial da Torcida dos Dibrados F.C — tickets, moderação, boas-vindas, sorteios e muito mais, tudo com a cara da nossa torcida. 💜⚽</p>
+    <div class="btns">
+      <a href="#comandos" class="btn btn-primary">Ver comandos</a>
+      <a href="#sobre" class="btn btn-ghost">Sobre o bot</a>
+    </div>
+    <div class="scroll-hint">↓ role pra conhecer</div>
+  </div>
+  <section id="sobre">
+    <h2 class="titulo">Sobre o Bot</h2>
+    <p class="titulo-sub">Feito com carinho pra torcida do Dibrados</p>
+    <div class="sobre-texto">
+      <p>O <strong>Dibrados FC</strong> é o bot oficial do servidor da nossa torcida. Ele cuida de tudo por aqui: recebe os novos membros com <strong>boas-vindas</strong>, organiza o atendimento com um <strong>sistema de tickets</strong> completo, mantém a paz com <strong>moderação e proteção anti-spam</strong>, solta <strong>anúncios oficiais</strong> e ainda anima a galera com <strong>sorteios</strong>.</p>
+      <br>
+      <p>Tudo isso rodando 24 horas, com a identidade visual roxa do <strong>Dibrados F.C</strong>. 🐍💜</p>
+    </div>
+  </section>
+  <section id="recursos">
+    <h2 class="titulo">O que ele faz</h2>
+    <p class="titulo-sub">Recursos principais do bot</p>
+    <div class="grid">
+      <div class="card"><div class="icone">🎫</div><h3>Tickets</h3><p>Painel com botões de Suporte, Denúncias e Imprensa. Reivindicação pela staff, transcrição completa e log de cada atendimento.</p></div>
+      <div class="card"><div class="icone">👋</div><h3>Boas-vindas</h3><p>Recebe cada novo membro com mensagem personalizada no canal e no privado, com a arte da torcida.</p></div>
+      <div class="card"><div class="icone">🔨</div><h3>Moderação</h3><p>Ban, kick, mute, unmute e limpeza de mensagens. Só a staff tem acesso.</p></div>
+      <div class="card"><div class="icone">🛡️</div><h3>Proteção</h3><p>Anti-spam e anti-divulgação automáticos, mantendo o servidor limpo.</p></div>
+      <div class="card"><div class="icone">📢</div><h3>Anúncios</h3><p>Comunicados oficiais em embed personalizado, feitos pelo Presidente.</p></div>
+      <div class="card"><div class="icone">🎉</div><h3>Sorteios</h3><p>Sorteios com botão de participação: um clique pra entrar e o bot escolhe o ganhador.</p></div>
+    </div>
+  </section>
+  <section id="comandos">
+    <h2 class="titulo">Comandos</h2>
+    <p class="titulo-sub">Tudo que você pode usar</p>
+    <div class="cmd-cat">
+      <div class="cmd-cat-titulo">🎫 Tickets</div>
+      <div class="cmd"><code>/painel_ticket</code><span>Envia o painel de atendimento (Presidente)</span></div>
+    </div>
+    <div class="cmd-cat">
+      <div class="cmd-cat-titulo">🔨 Moderação</div>
+      <div class="cmd"><code>/ban</code><span>Bane um membro</span></div>
+      <div class="cmd"><code>/kick</code><span>Expulsa um membro</span></div>
+      <div class="cmd"><code>/mute</code><span>Silencia um membro</span></div>
+      <div class="cmd"><code>/unmute</code><span>Remove o silêncio</span></div>
+      <div class="cmd"><code>/clear</code><span>Apaga mensagens do canal</span></div>
+    </div>
+    <div class="cmd-cat">
+      <div class="cmd-cat-titulo">📢 Comunidade</div>
+      <div class="cmd"><code>/anuncio</code><span>Faz um anúncio oficial (Presidente)</span></div>
+      <div class="cmd"><code>/sorteio</code><span>Cria um sorteio com botão (Presidente)</span></div>
+      <div class="cmd"><code>/tempo</code><span>Mostra seu tempo em call</span></div>
+      <div class="cmd"><code>/ranking_call</code><span>Ranking de tempo em call</span></div>
+    </div>
+  </section>
+  <footer>
+    <img src="https://i.imgur.com/JFsY739.png" alt="Dibrados FC" class="cobra-mini">
+    <p><strong>Dibrados FC 🐍</strong></p>
+    <p>Bot oficial da Torcida dos Dibrados F.C • Feito com 💜</p>
+  </footer>
+</body>
+</html>
